@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://bellaspainrelief.com/sitemap.xml
